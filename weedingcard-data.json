@@ -1,0 +1,105 @@
+{
+  "title": "Bushra Ansari & Imran Ansari | Wedding Invitation",
+  "hashtag": "#BushraWedsImran",
+  "couple": {
+    "bride": {
+      "firstName": "Bushra",
+      "fullName": "Bushra Ansari"
+    },
+    "groom": {
+      "firstName": "Imran",
+      "fullName": "Imran Ansari"
+    },
+    "displayName": "Bushra Ansari & Imran Ansari"
+  },
+  "parents": {
+    "bride": {
+      "father": "Haroon Rasheed",
+      "mother": "Salma"
+    },
+    "groom": {
+      "father": "Hashmuddin Ansari",
+      "mother": "Momina"
+    }
+  },
+  "dateRange": "2-3 January 2027",
+  "state": "Uttar Pradesh",
+  "description": "With love and blessings, we invite you to celebrate with Bushra Ansari and Imran Ansari. Open your invitation for event details.",
+  "rsvp": {
+    "enabled": false
+  },
+  "events": [
+    {
+      "id": "nikah",
+      "name": "Nikah",
+      "date": "2027-01-02",
+      "label": "Saturday, 2 January 2027",
+      "time": "7:00 PM",
+      "start": "20270102T133000Z",
+      "end": "20270102T153000Z",
+      "venue": "THE RED CHERRY RESORT",
+      "address": "Eidgah Road Shahdutt Ali Enclave (Tyagi Market, opposite Rashid Ali Gate), Loni, Ghaziabad, Uttar Pradesh 201102",
+      "map": "https://www.google.com/maps/dir/?api=1&destination=THE+RED+CHERRY+RESORT%2C+Eidgah+Road+Shahdutt+Ali+Enclave+%28Tyagi+Market%2C+opposite+Rashid+Ali+Gate%29%2C+Loni%2C+Ghaziabad%2C+Uttar+Pradesh+201102",
+      "calendar": "https://www.google.com/calendar/render?action=TEMPLATE&text=Nikah+%E2%80%94+Bushra+Ansari+%26+Imran+Ansari&dates=20270102T133000Z%2F20270102T153000Z&ctz=Asia%2FKolkata&location=THE+RED+CHERRY+RESORT%2C+Eidgah+Road+Shahdutt+Ali+Enclave+%28Tyagi+Market%2C+opposite+Rashid+Ali+Gate%29%2C+Loni%2C+Ghaziabad%2C+Uttar+Pradesh+201102"
+    },
+    {
+      "id": "walima",
+      "name": "Walima",
+      "date": "2027-01-03",
+      "label": "Sunday, 3 January 2027",
+      "time": "7:00 PM",
+      "start": "20270103T133000Z",
+      "end": "20270103T153000Z",
+      "venue": "Choudhary Bhagmal Singh Vatika (CBS Farms)",
+      "address": "Loni Dehat, Pavi Sadakpur, Uttar Pradesh 201103",
+      "map": "https://www.google.com/maps/dir/?api=1&destination=Choudhary+Bhagmal+Singh+Vatika+%28CBS+Farms%29%2C+Loni+Dehat%2C+Pavi+Sadakpur%2C+Uttar+Pradesh+201103",
+      "calendar": "https://www.google.com/calendar/render?action=TEMPLATE&text=Walima+%E2%80%94+Bushra+Ansari+%26+Imran+Ansari&dates=20270103T133000Z%2F20270103T153000Z&ctz=Asia%2FKolkata&location=Choudhary+Bhagmal+Singh+Vatika+%28CBS+Farms%29%2C+Loni+Dehat%2C+Pavi+Sadakpur%2C+Uttar+Pradesh+201103"
+    }
+  ],
+  "contacts": [
+    {
+      "relationship": "Bride's Elder Paternal Uncle",
+      "name": "Ataur Rahman Qasmi",
+      "phone": "9958324867",
+      "tel": "+919958324867",
+      "whatsapp": "https://wa.me/919958324867"
+    },
+    {
+      "relationship": "Bride's Father",
+      "name": "Haroon Rasheed",
+      "phone": "9971178758",
+      "tel": "+919971178758",
+      "whatsapp": "https://wa.me/919971178758"
+    },
+    {
+      "relationship": "Bride's Younger Paternal Uncle",
+      "name": "Mohammad Ansari",
+      "phone": "9312066872",
+      "tel": "+919312066872",
+      "whatsapp": "https://wa.me/919312066872"
+    },
+    {
+      "relationship": "Bride's Brother-in-law",
+      "name": "Mufti Nazim",
+      "phone": "8700969538",
+      "tel": "+918700969538",
+      "whatsapp": "https://wa.me/918700969538"
+    },
+    {
+      "relationship": "Bride's Elder Brother",
+      "name": "Ubaid Ur Rahman",
+      "phone": "9809724786",
+      "tel": "+919809724786",
+      "whatsapp": "https://wa.me/919809724786"
+    },
+    {
+      "relationship": "Bride's Younger Brother",
+      "name": "Hammad Ansari",
+      "phone": "9718506808",
+      "tel": "+919718506808",
+      "whatsapp": "https://wa.me/919718506808"
+    }
+  ],
+  "socialImage": "https://hammadewans.github.io/bushrawedsimran/assets/og-invitation.jpg",
+  "website": "https://hammadewans.github.io/bushrawedsimran/"
+}
